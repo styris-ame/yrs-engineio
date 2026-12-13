@@ -9,14 +9,14 @@ keywords = ["crdt", "yrs", "engine.io"]
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-yrs = { version = "0.28.0", features = ["sync"] }
+yrs = { version = "0.28.2", features = ["sync"] }
 parking_lot = "0.13"
 futures-util = { version = "0.3", features = ["sink"] }
-tokio = { version = "1.52", features = ["rt", "net", "sync", "macros"] }
+tokio = { version = "1.54", features = ["rt", "net", "sync", "macros"] }
 tracing = { version = "0.1", features = ["log"] }
-tokio-util = { version = "0.7.18", features = ["codec"] }
+tokio-util = { version = "0.7.20", features = ["codec"] }
 engineioxide = "0.18.1"
-bytes = "1.11"
+bytes = "1.12"
 kanal = { git = "https://github.com/styris-forks/kanal", branch = "main" }
 
 [dev-dependencies]
