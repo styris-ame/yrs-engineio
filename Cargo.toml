@@ -15,7 +15,7 @@ futures-util = { version = "0.3", features = ["sink"] }
 tokio = { version = "1.52", features = ["rt", "net", "sync", "macros"] }
 tracing = { version = "0.1", features = ["log"] }
 tokio-util = { version = "0.7.18", features = ["codec"] }
-engineioxide = "0.17.5"
+engineioxide = "0.18.1"
 bytes = "1.11"
 kanal = { git = "https://github.com/styris-forks/kanal", branch = "main" }
 
